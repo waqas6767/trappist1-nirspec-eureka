@@ -18,7 +18,7 @@ spectrum.
 Authors: Muhammad Waqas ([ORCID 0009-0002-1134-2666](https://orcid.org/0009-0002-1134-2666))
 and Taufiq Hidayat ([ORCID 0009-0008-8045-6054](https://orcid.org/0009-0008-8045-6054)),
 Institut Teknologi Bandung.
-This repository accompanies a paper in preparation by M. Waqas and T. Hidayat.
+This repository accompanies the paper by M. Waqas and T. Hidayat, submitted to *The Astronomical Journal* (AJ; manuscript AAS84023).
 
 ## Contents
 
